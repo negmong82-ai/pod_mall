@@ -1,21 +1,19 @@
 # Dependencies
 node_modules/
-.DS_Store
+client/node_modules/
+server/node_modules/
 
-# Environment variables
+# Env & Secrets
 .env
-.env.local
+server/.env
+client/.env.local
 
-# Build outputs
+# Build
 dist/
-dist-client/
-dist-server/
+build/
 
-# Logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Editor configs
+# IDE / System
+.DS_Store
 .vscode/
 .idea/
+*.log

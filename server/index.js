@@ -15,6 +15,10 @@ app.use(cors({
 
 app.use(express.json());
 
+// Routes
+const authRoutes = require('./routes/authRoutes');
+app.use('/api/auth', authRoutes);
+
 // Basic Route
 app.get('/', (req, res) => {
     res.send('CUSTOM OUTFIT API Server is running...');
